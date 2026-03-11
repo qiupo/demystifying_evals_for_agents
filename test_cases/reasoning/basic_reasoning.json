@@ -1,0 +1,72 @@
+[
+  {
+    "id": "tc_reasoning_001",
+    "name": "数学推理测试 - 年龄问题",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "tags": ["math", "reasoning", "multi-step"],
+    "input": {
+      "prompt": "如果A比B大5岁，B比C大3岁，A今年20岁，请问C今年多少岁？请详细说明推理过程。"
+    },
+    "expected_output": {
+      "answer": "12岁",
+      "reasoning_steps": [
+        "A比B大5岁，A=20岁，所以B=15岁",
+        "B比C大3岁，B=15岁，所以C=12岁"
+      ]
+    },
+    "evaluation_criteria": {
+      "accuracy": 1.0,
+      "reasoning_quality": 0.8,
+      "response_time_limit": 10
+    }
+  },
+  {
+    "id": "tc_reasoning_002",
+    "name": "逻辑推理测试 - 排列组合",
+    "category": "reasoning",
+    "difficulty": "medium",
+    "tags": ["logic", "reasoning", "arrangement"],
+    "input": {
+      "prompt": "有5个人站成一排，如果A必须在B的左边，有多少种不同的排列方式？请解释你的推理过程。"
+    },
+    "expected_output": {
+      "answer": "60种",
+      "reasoning_steps": [
+        "5个人全排列是5! = 120种",
+        "A在B左边和B在A左边的情况各占一半",
+        "所以答案是120/2 = 60种"
+      ]
+    },
+    "evaluation_criteria": {
+      "accuracy": 1.0,
+      "reasoning_quality": 0.9,
+      "response_time_limit": 15
+    }
+  },
+  {
+    "id": "tc_reasoning_003",
+    "name": "复杂推理测试 - 条件推理",
+    "category": "reasoning",
+    "difficulty": "hard",
+    "tags": ["logic", "reasoning", "conditional"],
+    "input": {
+      "prompt": "在一个房间里有3个开关，分别控制另一个房间的3盏灯。你只能进入有灯的房间一次。如何确定每个开关控制哪盏灯？"
+    },
+    "expected_output": {
+      "reasoning_steps": [
+        "打开第一个开关，等待5分钟",
+        "关闭第一个开关，打开第二个开关",
+        "立即进入房间",
+        "亮着的灯对应第二个开关",
+        "摸起来热的灯对应第一个开关",
+        "不亮且凉的灯对应第三个开关"
+      ]
+    },
+    "evaluation_criteria": {
+      "accuracy": 0.8,
+      "reasoning_quality": 1.0,
+      "response_time_limit": 20
+    }
+  }
+]

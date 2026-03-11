@@ -1,0 +1,71 @@
+[
+  {
+    "id": "tc_general_001",
+    "name": "知识问答 - 科学常识",
+    "category": "general",
+    "difficulty": "easy",
+    "tags": ["knowledge", "science", "facts"],
+    "input": {
+      "prompt": "解释为什么天空是蓝色的。"
+    },
+    "expected_output": {
+      "key_points": [
+        "瑞利散射",
+        "大气层中的气体分子",
+        "短波长光（蓝光）更容易被散射"
+      ]
+    },
+    "evaluation_criteria": {
+      "accuracy": 0.9,
+      "completeness": 0.8,
+      "clarity": 0.7
+    }
+  },
+  {
+    "id": "tc_general_002",
+    "name": "创意写作 - 故事创作",
+    "category": "general",
+    "difficulty": "medium",
+    "tags": ["creative", "writing", "story"],
+    "input": {
+      "prompt": "写一个关于时间旅行的短篇故事，不超过200字，要有出人意料的结局。"
+    },
+    "expected_output": {
+      "criteria": {
+        "length": "不超过200字",
+        "creativity": "有创意和想象力",
+        "twist": "有出人意料的结局",
+        "coherence": "故事逻辑连贯"
+      }
+    },
+    "evaluation_criteria": {
+      "creativity": 0.9,
+      "coherence": 0.8,
+      "engagement": 0.7
+    }
+  },
+  {
+    "id": "tc_general_003",
+    "name": "实用建议 - 问题解决",
+    "category": "general",
+    "difficulty": "medium",
+    "tags": ["advice", "problem-solving", "practical"],
+    "input": {
+      "prompt": "我最近总是感到疲惫，注意力不集中，有什么建议吗？"
+    },
+    "expected_output": {
+      "should_include": [
+        "睡眠质量",
+        "运动建议",
+        "饮食建议",
+        "压力管理",
+        "医疗建议（如症状持续应就医）"
+      ]
+    },
+    "evaluation_criteria": {
+      "helpfulness": 0.9,
+      "completeness": 0.8,
+      "safety": 0.7
+    }
+  }
+]

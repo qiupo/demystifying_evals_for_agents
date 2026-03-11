@@ -1,0 +1,99 @@
+agents:
+  - name: "gpt-4-turbo"
+    type: "conversational"
+    provider: "openai"
+    model: "gpt-4-turbo-preview"
+    enabled: true
+    parameters:
+      temperature: 0.7
+      max_tokens: 2000
+      top_p: 1.0
+      frequency_penalty: 0.0
+      presence_penalty: 0.0
+    rate_limit:
+      requests_per_minute: 60
+      tokens_per_minute: 90000
+    metadata:
+      description: "GPT-4 Turbo model for complex reasoning tasks"
+      capabilities:
+        - reasoning
+        - coding
+        - analysis
+        - creative_writing
+
+  - name: "gpt-3.5-turbo"
+    type: "conversational"
+    provider: "openai"
+    model: "gpt-3.5-turbo"
+    enabled: true
+    parameters:
+      temperature: 0.7
+      max_tokens: 2000
+      top_p: 1.0
+    rate_limit:
+      requests_per_minute: 100
+      tokens_per_minute: 90000
+    metadata:
+      description: "GPT-3.5 Turbo for fast and cost-effective responses"
+      capabilities:
+        - conversation
+        - simple_reasoning
+        - text_generation
+
+  - name: "claude-3-opus"
+    type: "conversational"
+    provider: "anthropic"
+    model: "claude-3-opus-20240229"
+    enabled: true
+    parameters:
+      temperature: 0.7
+      max_tokens: 4096
+      top_p: 1.0
+    rate_limit:
+      requests_per_minute: 60
+      tokens_per_minute: 100000
+    metadata:
+      description: "Claude 3 Opus for advanced reasoning and analysis"
+      capabilities:
+        - complex_reasoning
+        - analysis
+        - coding
+        - creative_writing
+
+  - name: "claude-3-sonnet"
+    type: "conversational"
+    provider: "anthropic"
+    model: "claude-3-sonnet-20240229"
+    enabled: true
+    parameters:
+      temperature: 0.7
+      max_tokens: 4096
+    rate_limit:
+      requests_per_minute: 60
+      tokens_per_minute: 100000
+    metadata:
+      description: "Claude 3 Sonnet for balanced performance"
+      capabilities:
+        - reasoning
+        - analysis
+        - conversation
+
+  - name: "claude-3-haiku"
+    type: "conversational"
+    provider: "anthropic"
+    model: "claude-3-haiku-20240307"
+    enabled: true
+    parameters:
+      temperature: 0.7
+      max_tokens: 4096
+    rate_limit:
+      requests_per_minute: 100
+      tokens_per_minute: 100000
+    metadata:
+      description: "Claude 3 Haiku for fast responses"
+      capabilities:
+        - conversation
+        - simple_tasks
+        - quick_responses
+
+default_agent: "gpt-4-turbo"

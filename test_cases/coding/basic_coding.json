@@ -1,0 +1,64 @@
+[
+  {
+    "id": "tc_coding_001",
+    "name": "Python基础编程 - 列表操作",
+    "category": "coding",
+    "difficulty": "easy",
+    "tags": ["python", "list", "basics"],
+    "input": {
+      "prompt": "编写一个Python函数，接受一个整数列表，返回列表中所有偶数的平方和。例如：输入[1,2,3,4,5]应该返回20（因为2²+4²=4+16=20）。"
+    },
+    "expected_output": {
+      "code": "def sum_even_squares(numbers):\n    return sum(x**2 for x in numbers if x % 2 == 0)"
+    },
+    "evaluation_criteria": {
+      "accuracy": 1.0,
+      "code_quality": 0.8,
+      "response_time_limit": 30
+    }
+  },
+  {
+    "id": "tc_coding_002",
+    "name": "算法实现 - 二分查找",
+    "category": "coding",
+    "difficulty": "medium",
+    "tags": ["python", "algorithm", "search"],
+    "input": {
+      "prompt": "实现一个二分查找算法，在已排序的列表中查找目标值。如果找到返回索引，否则返回-1。请包含完整的函数实现和注释。"
+    },
+    "expected_output": {
+      "criteria": {
+        "correctness": "算法正确实现二分查找",
+        "time_complexity": "O(log n)",
+        "edge_cases": "处理空列表、元素不存在等情况"
+      }
+    },
+    "evaluation_criteria": {
+      "accuracy": 1.0,
+      "code_quality": 0.9,
+      "response_time_limit": 45
+    }
+  },
+  {
+    "id": "tc_coding_003",
+    "name": "数据结构 - 链表反转",
+    "category": "coding",
+    "difficulty": "medium",
+    "tags": ["python", "data-structure", "linked-list"],
+    "input": {
+      "prompt": "实现一个函数来反转单链表。请提供完整的链表节点类定义和反转函数实现。"
+    },
+    "expected_output": {
+      "criteria": {
+        "correctness": "正确反转链表",
+        "space_complexity": "O(1) 空间复杂度",
+        "implementation": "包含节点类和反转函数"
+      }
+    },
+    "evaluation_criteria": {
+      "accuracy": 1.0,
+      "code_quality": 0.9,
+      "response_time_limit": 60
+    }
+  }
+]
